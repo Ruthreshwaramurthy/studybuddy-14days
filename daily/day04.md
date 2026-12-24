@@ -1,0 +1,1 @@
+A workflow follows a set of steps in a fixed order to complete a task, whereas an AI agent can decide what steps to take and which tools to use depending on the situation.
