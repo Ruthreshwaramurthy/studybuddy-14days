@@ -12,7 +12,7 @@ llm_provider = os.getenv("LLM_PROVIDER", "groq").lower()
 
 def get_llm():
     if llm_provider == "ollama":
-        return ChatOllama(model="llama3.2", num_gpu=0)
+        return ChatOllama(model="llama3.2")
     elif llm_provider == "groq":
         return ChatGroq(model="openai/gpt-oss-120b", temperature=.3) 
         
